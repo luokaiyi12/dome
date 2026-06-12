@@ -1,0 +1,10 @@
+{
+  "name": "daily-spending-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A static daily spending tracker for personal expense records.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}
